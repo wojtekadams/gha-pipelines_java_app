@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    uses: moja-org/gha-pipelines/.github/workflows/backend.yml@v1
+    with:
+      java-version: "25"
+      maven-version: "3.9.11"
+      # Enable once a self-hosted runner can reach SonarQube
+      # runner: self-hosted
+      # sonar: true
+    secrets: inherit
