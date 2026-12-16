@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   backend:
-    uses: moja-org/gha-pipelines/.github/workflows/backend.yml@v1
+    uses: wojtekadams/gha-pipelines_library/.github/workflows/backend.yml@v1
     with:
       java-version: "25"
       maven-version: "3.9.11"
