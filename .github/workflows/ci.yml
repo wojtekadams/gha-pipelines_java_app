@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   backend:
-    uses: wojtekadams/gha-pipelines_library/.github/workflows/backend.yml@v1
+    uses: wojtekadams/gha-pipelines_library/.github/workflows/backend.yml@main
     with:
       java-version: "25"
       maven-version: "3.9.11"
